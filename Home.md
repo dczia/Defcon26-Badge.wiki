@@ -5,7 +5,7 @@ D̢̢̞͚̮̟̠̻̰̘͍͎̜͇̣C͏̴̪̦͍̟͡Z̴̛̟̮͔͍̳̰̼̗̹̘̖̳̟̀�
 
 
 # About the Badge
-This years badge is a badge. You can wear it around your neck with a laynard if you prefer. It lights up, and if we can get some code written i may do other _things_
+This years badge is a badge. You can wear it around your neck with a laynard if you prefer. It lights up, and if we can get some code written it may do other _things_
 
 
 # Build Guide
