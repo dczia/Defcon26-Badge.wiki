@@ -5,7 +5,11 @@ D̢̢̞͚̮̟̠̻̰̘͍͎̜͇̣C͏̴̪̦͍̟͡Z̴̛̟̮͔͍̳̰̼̗̹̘̖̳̟̀�
 
 
 # About the Badge
-This years badge is a badge. You can wear it around your neck with a laynard if you prefer. It lights up, and if we can get some code written it may do other _things_
+This years badge is a badge. You can wear it around your neck with a laynard if you prefer. It lights up, and it will scan for and display the number of other BLE enabled Badgelife badges, and other Bluetooth devices.
+
+
+# Instructions for Use
+To use the badge, the bottom right key is the Exit / Menu key. Press this to get to the menu. The top two rows of keys are light patterns. Press one of these to change the light mode. Press the lower right exit key to return to the menu. The 3rd row down, left most button will begin scanning for Bluetooth Badges, and display a count. 
 
 
 # Build Guide
@@ -34,4 +38,6 @@ Bonus **** Format an SD card to Fat32 and stick it in. Flash the newest firmware
 
 LEDS are flickering. -- Possibly a bad solder joint. Use a soldering iron on low heat (300 deg C or less) to remelt all four pads on the led. The LEDs are heat sensitive, so be careful.
 
-Badge is stuck red and showing "Initializing" -- Batteries may be low. Change your batteries. Sometimes the badge will just take 10-20 seconds to boot due to shitty code. We are still working on that (Sorry our bad...) Also if you leave the OLED off, the badge will not boot due to improper resistance. Put your screen on.
+Badge is stuck red and showing "Initializing" -- Batteries may be low. Change your batteries. Sometimes the badge will just take 10-20 seconds to boot due to shitty code. We are still working on that (Sorry our bad...) Also if you leave the OLED off, the badge may not boot due to improper resistance. Put your screen on.
+
+** Important ** The color wave mode has some delays coded in, so mash the exit / menu key to return to the main menu.
